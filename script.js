@@ -116,3 +116,15 @@ function handleCellClick() {
     checkWinner();
 }
 
+function saveScores(){
+
+    localStorage.setItem("scores", JSON.stringify(scores));
+}
+
+updateScoreboard();
+
+cells.forEach(cell => {
+    cell.addEventListener("click", handleCellClick);
+});
+
+restart.addEventListener("click", restartGame);
