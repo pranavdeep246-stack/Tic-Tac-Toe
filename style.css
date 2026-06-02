@@ -50,3 +50,49 @@ h1{
     font-weight: bold;
     color: #38bdf8;
 }
+#status{
+    margin-bottom: 25px;
+    font-size: 24px;
+    font-weight: bold;
+
+}
+.board{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 12px;
+    margin-bottom: 25px;
+}
+.cell{
+    aspect-ratio: 1/1;
+    background: rgba(255,255,255,0.08);
+    backdrop-filter: blur(10px);
+    border-radius:15px ;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 52px;
+    font-weight: bold;
+   transition: all 0.25s ease;
+   user-select: none;
+
+}
+.cell:hover{
+    cursor: pointer;
+    transform: scale(1.05);
+    background: rgba(255,255,255,0.15);
+}
+#restart{
+    padding: 14px 30px;
+    font-weight: bold;
+    border-radius: 10px;
+    border: none;
+    outline: none;
+    color: white;
+    background-color: #38bdf8;
+    transition: all 0.2s ease;
+
+}
+#restart:hover{
+    cursor: pointer;
+transform: scale(1.05);
+}
