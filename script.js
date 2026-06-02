@@ -36,3 +36,83 @@ const winningCombinations = [
 
 
 
+function switchPlayer(){
+
+    currentPlayer = currentPlayer === "X" ? "O" : "X";
+
+    statusText.textContent = `Player ${currentPlayer}'s Turn`;
+}
+
+
+function checkWinner(){
+
+    let roundWon = false;
+
+    for(let combination of winningCombinations){
+
+        const [a,b,c] = combination;
+
+        if(
+            board[a] &&
+            board[a] === board[b] &&
+            board[a] === board[c]
+        ){
+
+            roundWon = true;
+
+            cells[a].classList.add("winner");
+            cells[b].classList.add("winner");
+            cells[c].classList.add("winner");
+
+            break;
+        }
+    }
+
+    if(roundWon){
+
+        statusText.textContent = `🎉 Player ${currentPlayer} Wins!`;
+
+        scores[currentPlayer]++;
+        saveScores();
+        updateScoreboard();
+
+        gameActive = false;
+        return;
+    }
+
+    if(!board.includes("")){
+
+        statusText.textContent = "🤝 It's a Draw!";
+
+        scores.Draw++;
+        saveScores();
+        updateScoreboard();
+
+        gameActive = false;
+        return;
+    }
+
+    switchPlayer();
+}
+
+
+function handleCellClick() {
+
+    const index = this.dataset.index;
+
+    if(board[index] !== "" || !gameActive){
+        return;
+    }
+
+    board[index] = currentPlayer;
+    this.textContent = currentPlayer;
+
+    if(currentPlayer === "X"){
+        this.classList.add("x");
+    } else {
+        this.classList.add("o");
+    }
+
+    checkWinner();
+}
+
