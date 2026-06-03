@@ -121,6 +121,21 @@ function saveScores(){
     localStorage.setItem("scores", JSON.stringify(scores));
 }
 
+function restartGame(){
+
+    board = ["", "", "", "", "", "", "", "", ""];
+    currentPlayer = "X";
+    gameActive = true;
+
+    statusText.textContent = "Player X's Turn";
+
+    cells.forEach(cell => {
+        cell.textContent = "";
+        cell.classList.remove("x");
+        cell.classList.remove("o");
+        cell.classList.remove("winner");
+    });
+}
 updateScoreboard();
 
 cells.forEach(cell => {
