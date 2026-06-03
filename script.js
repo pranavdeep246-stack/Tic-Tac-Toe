@@ -1,6 +1,7 @@
 const cells = document.querySelectorAll(".cell");
 const statusText = document.getElementById("status");
 const restart=document.getElementById("restart");
+const resetScores = document.getElementById("resetScores");
 
 const xscore=document.getElementById("Xscore");
 const oscore=document.getElementById("Oscore");
@@ -136,6 +137,23 @@ function restartGame(){
         cell.classList.remove("winner");
     });
 }
+
+
+function resetScoreboard(){
+
+    scores = {
+        X: 0,
+        O: 0,
+        Draw: 0
+    };
+
+    localStorage.removeItem("scores");
+    restartGame()
+
+    updateScoreboard();
+}
+
+
 updateScoreboard();
 
 cells.forEach(cell => {
@@ -143,3 +161,5 @@ cells.forEach(cell => {
 });
 
 restart.addEventListener("click", restartGame);
+
+resetScores.addEventListener("click", resetScoreboard);

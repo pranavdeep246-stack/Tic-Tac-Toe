@@ -6,7 +6,7 @@
 }
 body{
     min-height: 100vh;
-    padding: 20px;
+    padding: 30px;
     background: linear-gradient(135deg,#0f172a,#1e293b);
     display: flex;
     justify-content: center;
@@ -32,7 +32,7 @@ h1{
     margin-bottom:25px;
 }
 
-.scoreboard{
+.scorecard{
     flex: 1;
     background: rgba(255,255,255,0.08);
     backdrop-filter: blur(10px);
@@ -137,3 +137,22 @@ transform: scale(1.05);
         flex-direction: column;
     }
 }
+
+#resetScores{
+    margin-left: 75px;
+    border: none;
+    outline: none;
+    padding: 15px;
+    border-radius: 10px;
+    cursor: pointer;
+    background-color: #f472b6;
+    font-weight: bold;
+    color: white;
+    padding: 14px 25px;
+     transition: 0.2s;
+    
+}
+#resetScores:hover{
+    transform: scale(1.05);
+}
+
