@@ -139,20 +139,28 @@ transform: scale(1.05);
 }
 
 #resetScores{
-    margin-left: 75px;
     border: none;
     outline: none;
-    padding: 15px;
+   
     border-radius: 10px;
     cursor: pointer;
     background-color: #f472b6;
     font-weight: bold;
     color: white;
-    padding: 14px 25px;
+    padding: 14px 30px;
      transition: 0.2s;
+     
     
 }
 #resetScores:hover{
     transform: scale(1.05);
+}
+
+#button{
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+    min-width: none;
 }
 
