@@ -163,3 +163,37 @@ cells.forEach(cell => {
 restart.addEventListener("click", restartGame);
 
 resetScores.addEventListener("click", resetScoreboard);
+
+
+const themeBtn = document.getElementById("themechange");
+const themeLink = document.querySelector("link[rel='stylesheet']");
+
+const savedTheme = localStorage.getItem("theme");
+
+if(savedTheme === "light"){
+    themeLink.setAttribute("href", "style2.css");
+    themeBtn.textContent = "🌙 Dark Mode";
+}
+else{
+    themeLink.setAttribute("href", "style.css");
+    themeBtn.textContent = "☀️ Light Mode";
+}
+
+themeBtn.addEventListener("click", () => {
+
+    if(themeLink.getAttribute("href") === "style.css"){
+
+        themeLink.setAttribute("href", "style2.css");
+        themeBtn.textContent = "🌙 Dark Mode";
+
+        localStorage.setItem("theme", "light");
+    }
+    else{
+
+        themeLink.setAttribute("href", "style.css");
+        themeBtn.textContent = "☀️ Light Mode";
+
+        localStorage.setItem("theme", "dark");
+    }
+
+});

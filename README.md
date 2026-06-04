@@ -12,7 +12,7 @@ A modern browser-based Tic-Tac-Toe game built using **HTML, CSS, and JavaScript*
 * Reset scoreboard option
 * Responsive design for different screen sizes
 * Animated highlighting of winning cells
-* Modern dark-themed user interface
+* Interchangeable Dark and Light themed UI
 
 ## Technologies Used
 
@@ -86,14 +86,6 @@ I selected Tic-Tac-Toe because it is a compact project that demonstrates several
 * Code organization and readability
 
 The project helped me strengthen my understanding of JavaScript logic while creating a polished and interactive user experience.
-
-## Future Improvements
-
-* Single-player mode against an AI opponent
-* Minimax algorithm for unbeatable AI
-* Dark/Light theme toggle
-* Sound effects and enhanced animations
-* Player name customization
 
 ## Author
 
